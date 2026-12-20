@@ -7,7 +7,7 @@ import 'package:http/http.dart' as http;
 import 'domain.dart';
 
 const discoveryAddress =
-    'https://raw.githubusercontent.com/ethanworkspace/hybrid-rag-aquaculture-knowledge-platform/main/streamlit_cloud/backend_endpoint.json';
+    'https://raw.githubusercontent.com/pc-kuo/hybrid-rag-aquaculture-knowledge-platform/main/streamlit_cloud/backend_endpoint.json';
 
 class GatewayService implements AuthenticatedQuestionService {
   GatewayService({
