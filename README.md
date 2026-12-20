@@ -4,7 +4,7 @@ Android 與 iPhone 共用的 Flutter／Dart 專案，可用 Android Studio 開�
 
 ## 下載 Android 測試 APK
 
-[下載 0.3.2 線上問答 APK](https://github.com/ethanworkspace/aquaculture-knowledge-app/releases/download/v0.3.2-live/aquaculture-knowledge-app-0.3.2-live.apk) · [版本說明與校驗碼](https://github.com/ethanworkspace/aquaculture-knowledge-app/releases/tag/v0.3.2-live)
+[下載 0.3.2 線上問答 APK](https://github.com/pc-kuo/aquaculture-knowledge-app/releases/download/v0.3.2-live/aquaculture-knowledge-app-0.3.2-live.apk) · [版本說明與校驗碼](https://github.com/pc-kuo/aquaculture-knowledge-app/releases/tag/v0.3.2-live)
 
 Android 7.0 以上可安裝。使用**與網站相同的工作區存取碼**登入，即可向現有 v6 知識庫與 M2 提問，查看回答狀態及實際引用來源。本版是共用研究工作區，尚未提供個人帳號。
 
@@ -45,7 +45,7 @@ Windows 可使用 `scripts/build-apk.ps1`。詳見 [開發指南](docs/DEVELOPME
 
 `Flutter → HTTPS 工作區連線 → App 專用入口 → 現有 v6 知識庫／M2`。回答只顯示查核後的內容與來源；證據不足及驗證失敗會分別標示。斷線可重用原識別碼接續。
 
-既有 [Hybrid-RAG 專案](https://github.com/ethanworkspace/hybrid-rag-aquaculture-knowledge-platform) 保留知識庫、模型與研究紀錄。本 repo 不包含服務金鑰、資料庫、第三方來源全文、模型或使用者資料。
+既有 [Hybrid-RAG 專案](https://github.com/pc-kuo/hybrid-rag-aquaculture-knowledge-platform) 保留知識庫、模型與研究紀錄。本 repo 不包含服務金鑰、資料庫、第三方來源全文、模型或使用者資料。
 
 以下為 0.3.2 APK 安裝後的實際 App 畫面，拍攝於 Android 15 模擬器；目前尚未取得實體手機截圖。
 

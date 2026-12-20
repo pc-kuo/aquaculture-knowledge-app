@@ -64,6 +64,10 @@ void main() {
       final bodies = <String>[];
       final client = MockClient((req) async {
         if (req.url.host == 'raw.githubusercontent.com') {
+          expect(
+            req.url.toString(),
+            'https://raw.githubusercontent.com/pc-kuo/hybrid-rag-aquaculture-knowledge-platform/main/streamlit_cloud/backend_endpoint.json',
+          );
           expect(req.headers.containsKey('authorization'), isFalse);
           return response({
             'service': 'marine-knowledge-api',

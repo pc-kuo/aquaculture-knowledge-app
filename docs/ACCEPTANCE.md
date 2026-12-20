@@ -6,7 +6,7 @@
 
 **開發測試版主要功能通過；正式發佈驗收尚未完成。** 本次實際安裝並操作 Android 15 模擬器，修正 2 項問題。回覆速度、實體 Android 手機及 iPhone 仍需後續驗證。
 
-[下載 0.3.1 APK](https://github.com/ethanworkspace/aquaculture-knowledge-app/releases/download/v0.3.1-live/aquaculture-knowledge-app-0.3.1-live.apk) · [完整結果摘要](acceptance/results.json)
+[下載 0.3.1 APK](https://github.com/pc-kuo/aquaculture-knowledge-app/releases/download/v0.3.1-live/aquaculture-knowledge-app-0.3.1-live.apk) · [完整結果摘要](acceptance/results.json)
 
 ## 安裝及操作結果
 
